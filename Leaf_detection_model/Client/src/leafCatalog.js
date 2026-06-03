@@ -1,0 +1,78 @@
+export const leafCatalog = {
+  Apple_Healthy: {
+    title: 'Apple Healthy',
+    summary: 'Healthy foliage with no clear disease signature.',
+    action: 'Maintain routine inspection and balanced watering.',
+    urgency: 'Low',
+    accent: '#2f8f5b',
+    surface: 'rgba(47, 143, 91, 0.16)',
+    remedies: ['Prune for airflow', 'Water at the root zone', 'Remove debris under the tree'],
+  },
+  Apple_Scab: {
+    title: 'Apple Scab',
+    summary: 'Fungal spotting can spread quickly in wet conditions.',
+    action: 'Isolate affected leaves and improve canopy ventilation.',
+    urgency: 'High',
+    accent: '#d66a1f',
+    surface: 'rgba(214, 106, 31, 0.16)',
+    remedies: ['Remove infected leaves', 'Avoid overhead watering', 'Apply an appropriate fungicide if advised'],
+  },
+  Tomato_Healthy: {
+    title: 'Tomato Healthy',
+    summary: 'Vigorous growth with no immediate corrective action needed.',
+    action: 'Keep soil evenly moist and continue monitoring weekly.',
+    urgency: 'Low',
+    accent: '#3a9d5d',
+    surface: 'rgba(58, 157, 93, 0.16)',
+    remedies: ['Mulch lightly', 'Inspect undersides of leaves', 'Support stems as the plant grows'],
+  },
+  Tomato_Early_Blight: {
+    title: 'Tomato Early Blight',
+    summary: 'Concentric spotting indicates an early fungal pressure event.',
+    action: 'Prune affected foliage and protect remaining growth immediately.',
+    urgency: 'High',
+    accent: '#c85e3b',
+    surface: 'rgba(200, 94, 59, 0.16)',
+    remedies: ['Remove lower infected leaves', 'Rotate crops', 'Use mulch to reduce soil splash'],
+  },
+  Tomato_Late_Blight: {
+    title: 'Tomato Late Blight',
+    summary: 'This is a fast-moving infection that needs urgent attention.',
+    action: 'Act immediately to contain spread and protect nearby plants.',
+    urgency: 'Critical',
+    accent: '#8d2f3f',
+    surface: 'rgba(141, 47, 63, 0.16)',
+    remedies: ['Destroy heavily infected material', 'Avoid working plants when wet', 'Escalate treatment quickly'],
+  },
+  Grape_Healthy: {
+    title: 'Grape Healthy',
+    summary: 'The leaf appears stable and productive.',
+    action: 'Continue normal care with airflow and measured irrigation.',
+    urgency: 'Low',
+    accent: '#377f65',
+    surface: 'rgba(55, 127, 101, 0.16)',
+    remedies: ['Train vines for sunlight', 'Keep the row floor clean', 'Monitor after humid periods'],
+  },
+  Grape_Black_Rot: {
+    title: 'Grape Black Rot',
+    summary: 'Dark lesions suggest a disease pattern that can spread via spores.',
+    action: 'Remove affected tissues and reduce moisture on foliage.',
+    urgency: 'High',
+    accent: '#7a4a1f',
+    surface: 'rgba(122, 74, 31, 0.16)',
+    remedies: ['Dispose of mummified fruit', 'Improve circulation', 'Apply protective spray if required'],
+  },
+  Unknown_Condition: {
+    title: 'Unmapped Condition',
+    summary: 'The backend returned a label that is not in the local catalog.',
+    action: 'Review the model class list and extend the client mapping.',
+    urgency: 'Medium',
+    accent: '#6c7280',
+    surface: 'rgba(108, 114, 128, 0.16)',
+    remedies: ['Sync backend and client labels', 'Verify model output order', 'Add a dedicated summary card'],
+  },
+};
+
+export function getLeafProfile(label) {
+  return leafCatalog[label] ?? leafCatalog.Unknown_Condition;
+}
