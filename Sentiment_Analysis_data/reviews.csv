@@ -1,0 +1,21 @@
+Review,Sentiment
+"Too bad",NEGATIVE
+"Process is very slow",NEGATIVE
+"Worst experience ever",NEGATIVE
+"Poor customer support",NEGATIVE
+"Not satisfied with the service",NEGATIVE
+"Terrible quality",NEGATIVE
+"Product stopped working after one day",NEGATIVE
+"Very disappointing",NEGATIVE
+"Excellent service",POSITIVE
+"Good product",POSITIVE
+"Highly recommended",POSITIVE
+"Fast delivery and great quality",POSITIVE
+"Amazing experience",POSITIVE
+"Very satisfied with the purchase",POSITIVE
+"Outstanding customer support",POSITIVE
+"Best product I have used",POSITIVE
+"Works perfectly",POSITIVE
+"Value for money",POSITIVE
+"Good performance",POSITIVE
+"Happy with the service",POSITIVE
